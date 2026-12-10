@@ -1,16 +1,40 @@
-/* Здесь вы напишете основную часть стилей страницы.
-
-Будьте внимательны! Для корректной работы скриптов на этом сайте нужно, чтобы в HTML некоторые классы были названы особым образом:
-✦ like-icon — для svg-иконки анимированного сердца
-✦ card__like-button — для кнопки Like рядом с иконкой
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ card__icon-button — для кнопки, оборачивающей иконку
-✦ is-liked — для обозначения состояния лайкнутой иконки в виде сердца
-✦ button__text — для обозначения текстового элемента внутри кнопки
-
-*/
-
 .page {
   min-inline-size: 320px;
   min-block-size: 100dvb;
+  padding-block: 100px;
+  color: var(--color-ink);
+  font-family: var(--font-main);
+  font-size: 18px;
+  font-variation-settings: "wght" var(--weight-text);
+  background-color: var(--color-paper);
+  background-image: var(--page-background);
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+.content-width {
+  inline-size: min(100%, var(--content-width));
+  margin-inline: auto;
+}
+
+.header {
+  display: grid;
+  justify-items: center;
+  gap: 20px;
+  border: 2px solid currentColor;
+  padding-block: var(--header-padding);
+  font-family: var(--font-accent);
+  line-height: 1;
+  text-align: center;
+  text-transform: uppercase;
+  background-color: var(--color-paper);
+}
+
+.header__logo {
+  font-size: min(var(--logo-size), 14vw);
+}
+
+.header__title {
+  font-size: var(--title-size);
+  font-weight: 400;
 }
