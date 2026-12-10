@@ -38,3 +38,122 @@
   font-size: var(--title-size);
   font-weight: 400;
 }
+
+.cards {
+  display: grid;
+  gap: 50px;
+  margin-block-start: 100px;
+}
+
+.card {
+  min-inline-size: 0;
+  border: 2px solid currentColor;
+  background-color: var(--color-paper);
+}
+
+.card__title {
+  padding: 4px 10px;
+  font-size: 18px;
+  font-weight: var(--weight-title);
+  font-variation-settings: "wght" var(--weight-title);
+  line-height: 1.22;
+}
+
+.card__image-wrap {
+  position: relative;
+  overflow: hidden;
+  border-block: 2px solid currentColor;
+  isolation: isolate;
+}
+
+.card__image {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 98% center;
+}
+
+.card__label {
+  position: absolute;
+  inset-block-start: 25px;
+  inset-inline-end: 25px;
+  max-inline-size: calc(100% - 50px);
+  font-family: var(--font-accent);
+  font-size: 14px;
+  line-height: 1;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+  opacity: 0.5;
+  mix-blend-mode: hard-light;
+  text-shadow:
+    1px 0 var(--label-stroke),
+    -1px 0 var(--label-stroke),
+    0 1px var(--label-stroke),
+    0 -1px var(--label-stroke);
+}
+
+@supports ((-webkit-text-stroke: 1px #fff) or (text-stroke: 1px #fff)) {
+  .card__label {
+    -webkit-text-stroke: 1px var(--label-stroke);
+    text-stroke: 1px var(--label-stroke);
+    text-shadow: none;
+  }
+}
+
+.card__content {
+  display: grid;
+  gap: 25px;
+  padding: var(--card-padding);
+  line-height: 1.17;
+}
+
+.card__actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 6px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--color-ink);
+  padding: 0;
+  color: var(--color-ink);
+  font-family: var(--font-accent);
+  font-size: 14px;
+  line-height: 0.9;
+  background-color: var(--color-paper);
+  cursor: pointer;
+}
+
+.card__like-button {
+  inline-size: 130px;
+  min-block-size: 38px;
+}
+
+.card__icon-button {
+  display: grid;
+  place-content: center;
+  inline-size: 43px;
+  block-size: 38px;
+  border: 2px solid transparent;
+  padding: 0;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.like-icon {
+  display: block;
+}
+
+.heart-fill {
+  fill: transparent;
+}
+
+.is-liked .heart-fill {
+  fill: #ff0000;
+}

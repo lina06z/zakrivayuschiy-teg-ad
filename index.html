@@ -17,5 +17,36 @@
       <p class="header__logo" aria-hidden="true">&lt;/HTML&gt;</p>
       <h1 class="header__title">Закрывающий тег</h1>
     </header>
+    <main class="cards content-width">
+      <article class="card">
+        <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+        <div class="card__image-wrap">
+          <img
+            class="card__image"
+            src="./images/night-van.png"
+            alt="Белый фургон с красной крышей на ночной пиксельной улице"
+            width="1800"
+            height="1200"
+          />
+          <span class="card__label">Старт</span>
+        </div>
+        <div class="card__content">
+          <p>Это было самое начало пути. На этом этапе важно было проникнуться основами и настроиться на учёбу. И, возможно, подумать, как новые знания могут повлиять на ваше будущее.</p>
+          <p>Я открыла стартовый файл и попробовала изменить пару строк. Увидеть результат сразу в браузере оказалось лучшим способом перестать бояться пустой страницы.</p>
+          <div class="card__actions">
+            <button class="card__icon-button" type="button" aria-label="Нравится" aria-pressed="false">
+              <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
+                <path class="heart-fill" d="M12 9H18V12H21V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z" />
+                <path fill="currentColor" fill-rule="evenodd" d="M12 6H18V9H21V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9V12H9V21H12V24H15V27H18V30H21V27H24V24H27V21H30V12H27V9H21V12H18V9Z" />
+              </svg>
+            </button>
+            <button class="button card__like-button" type="button">
+              <span class="button__text" lang="en">Like</span>
+            </button>
+          </div>
+        </div>
+      </article>
+    </main>
+    <script src="./scripts/like.js"></script>
   </body>
 </html>
