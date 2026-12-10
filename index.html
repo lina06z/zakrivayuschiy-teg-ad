@@ -250,6 +250,26 @@
         </div>
       </article>
     </main>
+    <footer class="footer content-width">
+      <button class="button save-button" type="button" aria-haspopup="dialog">
+        <svg class="save-button__icon" viewBox="0 0 39 39" width="21" height="21" aria-hidden="true">
+          <use href="./svg/floppy.svg#floppy"></use>
+        </svg>
+        <span class="button__text">Сохранить на память</span>
+      </button>
+    </footer>
+    <dialog class="save-dialog" aria-labelledby="save-dialog-title">
+      <svg class="save-dialog__icon" viewBox="0 0 39 39" width="39" height="39" aria-hidden="true">
+        <use href="./svg/floppy.svg#floppy"></use>
+      </svg>
+      <p class="save-dialog__title" id="save-dialog-title">Вставьте дискету, чтобы продолжить</p>
+      <form class="save-dialog__form" method="dialog">
+        <button class="button dialog-button" type="submit" autofocus>
+          <span class="button__text">ОК</span>
+        </button>
+      </form>
+    </dialog>
     <script src="./scripts/like.js"></script>
+    <script src="./scripts/dialog.js"></script>
   </body>
 </html>
