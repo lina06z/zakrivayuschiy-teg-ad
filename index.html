@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="./styles/globals.css" />
     <link rel="stylesheet" href="./styles/variables.css" />
     <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/animations.css" />
   </head>
   <body class="page">
     <header class="header content-width">
@@ -36,8 +37,12 @@
           <div class="card__actions">
             <button class="card__icon-button" type="button" aria-label="Нравится" aria-pressed="false">
               <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
-                <path class="heart-fill" d="M12 9H18V12H21V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z" />
-                <path fill="currentColor" fill-rule="evenodd" d="M12 6H18V9H21V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9V12H9V21H12V24H15V27H18V30H21V27H24V24H27V21H30V12H27V9H21V12H18V9Z" />
+                <g class="heart">
+                  <path class="main-body" d="M12 9H18V12H21V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z" />
+                  <path class="core" d="M12 12H18V15H21V12H27V21H24V24H21V27H18V24H15V21H12Z" />
+                  <path class="contour" fill-rule="evenodd" d="M12 6H18V9H21V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9V12H9V21H12V24H15V27H18V30H21V27H24V24H27V21H30V12H27V9H21V12H18V9Z" />
+                </g>
+                <path class="sparks" d="M3 9H6V12H3ZM33 9H36V12H33ZM0 21H3V24H0ZM36 21H39V24H36ZM9 30H12V33H9ZM27 30H30V33H27ZM18 0H21V3H18Z" />
               </svg>
             </button>
             <button class="button card__like-button" type="button">
@@ -65,8 +70,12 @@
           <div class="card__actions">
             <button class="card__icon-button" type="button" aria-label="Нравится" aria-pressed="false">
               <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
-                <path class="heart-fill" d="M12 9H18V12H21V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z" />
-                <path fill="currentColor" fill-rule="evenodd" d="M12 6H18V9H21V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9V12H9V21H12V24H15V27H18V30H21V27H24V24H27V21H30V12H27V9H21V12H18V9Z" />
+                <g class="heart">
+                  <path class="main-body" d="M12 9H18V12H21V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z" />
+                  <path class="core" d="M12 12H18V15H21V12H27V21H24V24H21V27H18V24H15V21H12Z" />
+                  <path class="contour" fill-rule="evenodd" d="M12 6H18V9H21V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9V12H9V21H12V24H15V27H18V30H21V27H24V24H27V21H30V12H27V9H21V12H18V9Z" />
+                </g>
+                <path class="sparks" d="M3 9H6V12H3ZM33 9H36V12H33ZM0 21H3V24H0ZM36 21H39V24H36ZM9 30H12V33H9ZM27 30H30V33H27ZM18 0H21V3H18Z" />
               </svg>
             </button>
             <button class="button card__like-button" type="button">
@@ -94,8 +103,12 @@
           <div class="card__actions">
             <button class="card__icon-button" type="button" aria-label="Нравится" aria-pressed="false">
               <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
-                <path class="heart-fill" d="M12 9H18V12H21V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z" />
-                <path fill="currentColor" fill-rule="evenodd" d="M12 6H18V9H21V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9V12H9V21H12V24H15V27H18V30H21V27H24V24H27V21H30V12H27V9H21V12H18V9Z" />
+                <g class="heart">
+                  <path class="main-body" d="M12 9H18V12H21V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z" />
+                  <path class="core" d="M12 12H18V15H21V12H27V21H24V24H21V27H18V24H15V21H12Z" />
+                  <path class="contour" fill-rule="evenodd" d="M12 6H18V9H21V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9V12H9V21H12V24H15V27H18V30H21V27H24V24H27V21H30V12H27V9H21V12H18V9Z" />
+                </g>
+                <path class="sparks" d="M3 9H6V12H3ZM33 9H36V12H33ZM0 21H3V24H0ZM36 21H39V24H36ZM9 30H12V33H9ZM27 30H30V33H27ZM18 0H21V3H18Z" />
               </svg>
             </button>
             <button class="button card__like-button" type="button">
@@ -123,8 +136,12 @@
           <div class="card__actions">
             <button class="card__icon-button" type="button" aria-label="Нравится" aria-pressed="false">
               <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
-                <path class="heart-fill" d="M12 9H18V12H21V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z" />
-                <path fill="currentColor" fill-rule="evenodd" d="M12 6H18V9H21V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9V12H9V21H12V24H15V27H18V30H21V27H24V24H27V21H30V12H27V9H21V12H18V9Z" />
+                <g class="heart">
+                  <path class="main-body" d="M12 9H18V12H21V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z" />
+                  <path class="core" d="M12 12H18V15H21V12H27V21H24V24H21V27H18V24H15V21H12Z" />
+                  <path class="contour" fill-rule="evenodd" d="M12 6H18V9H21V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9V12H9V21H12V24H15V27H18V30H21V27H24V24H27V21H30V12H27V9H21V12H18V9Z" />
+                </g>
+                <path class="sparks" d="M3 9H6V12H3ZM33 9H36V12H33ZM0 21H3V24H0ZM36 21H39V24H36ZM9 30H12V33H9ZM27 30H30V33H27ZM18 0H21V3H18Z" />
               </svg>
             </button>
             <button class="button card__like-button" type="button">
@@ -152,8 +169,12 @@
           <div class="card__actions">
             <button class="card__icon-button" type="button" aria-label="Нравится" aria-pressed="false">
               <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
-                <path class="heart-fill" d="M12 9H18V12H21V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z" />
-                <path fill="currentColor" fill-rule="evenodd" d="M12 6H18V9H21V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9V12H9V21H12V24H15V27H18V30H21V27H24V24H27V21H30V12H27V9H21V12H18V9Z" />
+                <g class="heart">
+                  <path class="main-body" d="M12 9H18V12H21V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z" />
+                  <path class="core" d="M12 12H18V15H21V12H27V21H24V24H21V27H18V24H15V21H12Z" />
+                  <path class="contour" fill-rule="evenodd" d="M12 6H18V9H21V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9V12H9V21H12V24H15V27H18V30H21V27H24V24H27V21H30V12H27V9H21V12H18V9Z" />
+                </g>
+                <path class="sparks" d="M3 9H6V12H3ZM33 9H36V12H33ZM0 21H3V24H0ZM36 21H39V24H36ZM9 30H12V33H9ZM27 30H30V33H27ZM18 0H21V3H18Z" />
               </svg>
             </button>
             <button class="button card__like-button" type="button">
@@ -181,8 +202,12 @@
           <div class="card__actions">
             <button class="card__icon-button" type="button" aria-label="Нравится" aria-pressed="false">
               <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
-                <path class="heart-fill" d="M12 9H18V12H21V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z" />
-                <path fill="currentColor" fill-rule="evenodd" d="M12 6H18V9H21V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9V12H9V21H12V24H15V27H18V30H21V27H24V24H27V21H30V12H27V9H21V12H18V9Z" />
+                <g class="heart">
+                  <path class="main-body" d="M12 9H18V12H21V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z" />
+                  <path class="core" d="M12 12H18V15H21V12H27V21H24V24H21V27H18V24H15V21H12Z" />
+                  <path class="contour" fill-rule="evenodd" d="M12 6H18V9H21V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9V12H9V21H12V24H15V27H18V30H21V27H24V24H27V21H30V12H27V9H21V12H18V9Z" />
+                </g>
+                <path class="sparks" d="M3 9H6V12H3ZM33 9H36V12H33ZM0 21H3V24H0ZM36 21H39V24H36ZM9 30H12V33H9ZM27 30H30V33H27ZM18 0H21V3H18Z" />
               </svg>
             </button>
             <button class="button card__like-button" type="button">
@@ -210,8 +235,12 @@
           <div class="card__actions">
             <button class="card__icon-button" type="button" aria-label="Нравится" aria-pressed="false">
               <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
-                <path class="heart-fill" d="M12 9H18V12H21V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z" />
-                <path fill="currentColor" fill-rule="evenodd" d="M12 6H18V9H21V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9V12H9V21H12V24H15V27H18V30H21V27H24V24H27V21H30V12H27V9H21V12H18V9Z" />
+                <g class="heart">
+                  <path class="main-body" d="M12 9H18V12H21V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z" />
+                  <path class="core" d="M12 12H18V15H21V12H27V21H24V24H21V27H18V24H15V21H12Z" />
+                  <path class="contour" fill-rule="evenodd" d="M12 6H18V9H21V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9V12H9V21H12V24H15V27H18V30H21V27H24V24H27V21H30V12H27V9H21V12H18V9Z" />
+                </g>
+                <path class="sparks" d="M3 9H6V12H3ZM33 9H36V12H33ZM0 21H3V24H0ZM36 21H39V24H36ZM9 30H12V33H9ZM27 30H30V33H27ZM18 0H21V3H18Z" />
               </svg>
             </button>
             <button class="button card__like-button" type="button">
@@ -239,8 +268,12 @@
           <div class="card__actions">
             <button class="card__icon-button" type="button" aria-label="Нравится" aria-pressed="false">
               <svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true">
-                <path class="heart-fill" d="M12 9H18V12H21V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z" />
-                <path fill="currentColor" fill-rule="evenodd" d="M12 6H18V9H21V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9V12H9V21H12V24H15V27H18V30H21V27H24V24H27V21H30V12H27V9H21V12H18V9Z" />
+                <g class="heart">
+                  <path class="main-body" d="M12 9H18V12H21V9H27V12H30V21H27V24H24V27H21V30H18V27H15V24H12V21H9V12H12Z" />
+                  <path class="core" d="M12 12H18V15H21V12H27V21H24V24H21V27H18V24H15V21H12Z" />
+                  <path class="contour" fill-rule="evenodd" d="M12 6H18V9H21V6H27V9H30V12H33V21H30V24H27V27H24V30H21V33H18V30H15V27H12V24H9V21H6V12H9V9H12ZM12 9V12H9V21H12V24H15V27H18V30H21V27H24V24H27V21H30V12H27V9H21V12H18V9Z" />
+                </g>
+                <path class="sparks" d="M3 9H6V12H3ZM33 9H36V12H33ZM0 21H3V24H0ZM36 21H39V24H36ZM9 30H12V33H9ZM27 30H30V33H27ZM18 0H21V3H18Z" />
               </svg>
             </button>
             <button class="button card__like-button" type="button">
